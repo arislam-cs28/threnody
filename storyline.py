@@ -32,7 +32,7 @@ def one_choice1(): # the WHAT ARE YOU DOING HERE? choice
     char_print("\"")
 
 def one_choice2(): # the NO NEED TO REMIND ME choice
-    vts.emotion["harsh"] += 2
+    vts.emotion["harsh"] += 2 # adding harshness values
     print("")
 
 def beginning():
@@ -69,7 +69,3 @@ The darling who shall not return.\033[0m""")
 
     if choice:
         actions[choice]()
-
-
-
-one_choice1()
